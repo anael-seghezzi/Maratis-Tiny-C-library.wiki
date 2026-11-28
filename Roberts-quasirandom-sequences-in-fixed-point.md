@@ -3,7 +3,7 @@
 If you don't already know about the low discrepancy quasirandom sequences discovered by Dr. Martin Roberts (the R-sequences), I invite you to read his article first. (Visible here on the Internet Archive) [extremelearning.com.au/unreasonable-effectiveness-of-quasirandom-sequences](https://web.archive.org/web/20251224181229/https://extremelearning.com.au/unreasonable-effectiveness-of-quasirandom-sequences/)
 
 The R-sequences are very cool, they display incredible properties and are easy to generate, and fast !<br>
-They are often computed using floating like this:
+They are often computed using floating point like this:
 
 ```
 double r_phi(int dim)
