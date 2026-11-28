@@ -63,8 +63,8 @@ There are also other smarter ways to improve precision:
 ## Fixed point
 
 Thanks to unsigned integers wrapping around we can use the full 32 bits of an uint32_t.<br>
-We can iterate with additions at constant precision. For the full 32 bit range, or 4 294 967 296 iterations.
-A simple way to do it is this:
+We can iterate with additions at constant precision. For the full 32 bit range, or 4 294 967 296 iterations.<br>
+A simple way to do it:
 
 ```
 void r_alpha_u32(uint32_t *alpha, int dim)
