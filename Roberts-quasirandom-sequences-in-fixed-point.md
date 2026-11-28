@@ -54,7 +54,7 @@ Iteration 200000 to 202000:<br>
 Iteration 500000 to 502000:<br>
 ![](https://github.com/anael-seghezzi/Maratis-Tiny-C-library/blob/master/tests/r-sequences/r_f32_3.png)<br>
 
-You can use double instead of float to dramatically improve precision, but it may still have non-uniform precision issues.<br>
+You can use double instead of float to dramatically improve precision, but it may still have non-uniform precision issues.
 There are also other smarter ways to improve precision:
 [www.martysmods.com/a-better-r2-sequence](https://www.martysmods.com/a-better-r2-sequence/)
 
