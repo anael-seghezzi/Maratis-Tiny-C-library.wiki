@@ -78,7 +78,7 @@ void r_alpha_u32(uint32_t *alpha, int dim)
 	uint32_t alpha[2];
 	r_alpha_u32(alpha, 2);
 
-	uint32_t z[2] = {0};
+	uint32_t z[2] = {0}; // note that this can be initialised with random seeds
 
 	for (int i = 0; i < 2000; i++) {
 
