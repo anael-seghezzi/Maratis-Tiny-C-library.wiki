@@ -64,12 +64,17 @@ Thanks to unsigned integers wrapping around we can use the full 32 bits of an ui
 We can iterate with additions at constant precision. For the full 32 bit range, or 4 294 967 296 iterations.<br>
 A simple way to do it:
 
+**Edit:** let's not forget rounding to odd https://marc-b-reynolds.github.io/distribution/2020/01/24/Rank1Pre.html
+
 ```
 void r_alpha_u32(uint32_t *alpha, int dim)
 {
 	double phi = r_phi(dim);
-	for (int i = 0; i < dim; i++)
-		alpha[i] = ((double)UINT32_MAX + 1.0) * pow(1.0/phi, 1+i);
+	for (int i = 0; i < dim; i++) {
+		uint32_t a = ((double)UINT32_MAX + 1.0) * pow(1.0/phi, 1+i);
+		if (a&1) a++; // round to odd
+		alpha[i] = a;
+	}
 }
 ```
 ```
