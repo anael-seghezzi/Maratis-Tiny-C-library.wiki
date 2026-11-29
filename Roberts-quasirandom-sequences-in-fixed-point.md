@@ -72,7 +72,7 @@ void r_alpha_u32(uint32_t *alpha, int dim)
 	double phi = r_phi(dim);
 	for (int i = 0; i < dim; i++) {
 		uint32_t a = ((double)UINT32_MAX + 1.0) * pow(1.0/phi, 1+i);
-		if (a&1) a++; // round to odd
+		if (!(a&1)) a++; // round to odd
 		alpha[i] = a;
 	}
 }
